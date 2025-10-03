@@ -1,0 +1,10 @@
+const full_name:string = "Joseph Ganjayela";
+const score: number =20;
+const is_enrolled :boolean =true;
+const nothing_here :null = null;
+const not_defined_yet : undefined = undefined;
+const list_of_integers:number[] = [1,2,3,4,5];
+const list_of_strings:Array<string> = ["apple","banana","cherry"];
+const person :[string,number,boolean] = ["Joseph",20,true];
+const person2 :{name:string,age:number,is_student:boolean} = {name:"Joseph",age:20,is_student:true};
+console.log(full_name,score,is_enrolled,nothing_here,not_defined_yet,list_of_integers,list_of_strings,person,person2);

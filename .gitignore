@@ -1,0 +1,79 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# TypeScript
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+*.log.*
+log/
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Caches
+.cache/
+.tmp/
+tmp/
+temp/
+coverage/
+.nyc_output/
+.eslintcache
+.stylelintcache
+
+# Editors/IDEs
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Tests
+coverage-final.json
+coverage/
+jest-html-reporters-*
+test-results/
+playwright-report/
+.playwright/
+
+# Tools / bundlers
+.parcel-cache/
+.next/
+.next/static/
+.vercel/
+.svelte-kit/
+.vite/
+vite.config.ts.timestamp-*
+storybook-static/
+.storybook-out/
+webpack-stats.json
+
+# Frontend build artifacts
+build/
+*.map
+
+# Misc
+*.swp
+*.swo
+*.orig
+*.patch
